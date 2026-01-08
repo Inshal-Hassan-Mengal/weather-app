@@ -1,0 +1,172 @@
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+
+body {
+ background-image: url(/photo-1504253163759-c23fccaebb55\ \(1\).jpg) ;
+background-position: center;
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+#form{
+width: 100%;
+display: flex;
+justify-content: center;
+flex-wrap: wrap;
+position: absolute;
+top: 0;
+}
+.container {
+  background-color: white;
+  padding: 30px;
+  border-radius: 15px;
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.1);
+  width: 90%;
+  max-width: 400px;
+  text-align: center;
+}
+
+
+.container h1 {
+  margin-bottom: 20px;
+  color: #333;
+}
+
+/* Search Box */
+.search-box {
+  display: flex;
+  gap: 10px;
+  margin-bottom: 20px;
+}
+
+.search-box input {
+  flex: 1;
+  padding: 10px 15px;
+  font-size: 16px;
+  border: 2px solid #ccc;
+  border-radius: 8px;
+}
+
+.search-box button {
+  padding: 10px 20px;
+  background-color: #4a90e2;
+  color: white;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: background 0.3s;
+}
+
+.search-box button:hover {
+  background-color: #357ABD;
+}
+
+/* Weather Box */
+.weather-box {
+  margin-top: 15px;
+}
+
+.weather-box  {
+  background: rgba(255, 255, 255, 0.15); /* translucent */
+  border-radius: 20px;
+  padding: 25px 30px;
+  /* max-width: 350px; */
+  margin: 20px auto 0;
+  text-align: center;
+  width: 50vw;
+  color: #fff;
+  box-shadow: 0 8px 32px rgba(31, 38, 135, 0.2);
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+  border: 1px solid rgba(255, 255, 255, 0.3);
+}
+
+.weather-box img {
+  width: 80px;
+  height: 80px;
+  margin-bottom: 10px;
+}
+
+.weather-box h2 {
+  margin-bottom: 10px;
+  color: #444;
+}
+
+.weather-box p {
+  font-size: 18px;
+  color: #555;
+}
+
+
+.error {
+  color: red;
+  margin-top: 10px;
+  font-size: 14px;
+}
+
+
+.hidden {
+  display: none;
+}
+
+
+/* For tablets and below (max-width: 768px) */
+@media (max-width: 768px) {
+  .search-box {
+    flex-direction: column;
+  }
+
+  .search-box input,
+  .search-box button {
+    width: 100%;
+  }
+
+  .search-box button {
+    margin-top: 10px;
+  }
+
+  .container {
+    padding: 20px;
+  }
+
+  .weather-box img {
+    width: 60px;
+    height: 60px;
+  }
+
+  .weather-box p {
+    font-size: 16px;
+  }
+}
+
+
+/* For small phones (max-width: 480px) */
+@media (max-width: 480px) {
+  .container h1 {
+    font-size: 24px;
+  }
+
+  .search-box input {
+    font-size: 14px;
+    padding: 8px 12px;
+  }
+
+  .search-box button {
+    padding: 8px 12px;
+    font-size: 14px;
+  }
+
+  .weather-box h2 {
+    font-size: 20px;
+  }
+
+  .weather-box p {
+    font-size: 14px;
+  }
+}
